@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PORT=3001 npm start --prefix /home/kenan/COMP3133/Lab07_101487858/exercise-1/myapp)",
+      "Bash(cd:*)"
+    ]
+  }
+}
